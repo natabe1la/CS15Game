@@ -63,8 +63,12 @@ No install and no build step. Just open the file:
 
 ## Credits
 
-Created by [your name / team]. Built with a little help from Claude.
+Created by 
+Amber Nathalie Bonilla
+Rod Johann Mora
+Caryl Bongcawil
+Built with a little help from Claude;)
 
 ## License
 
-Add your license here (for example, MIT).
+University of Mindanao, BCSC Students 
